@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack Casino</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>♠ BLACKJACK ♠</h1>
+        <p>21 - Casino Table</p>
+    </header>
+
+    <main class="game-container">
+
+        <section class="info-panel">
+            <div class="info-box">
+                <span>Saldo</span>
+                <strong id="balance">1000</strong>
+                <small>crediti virtuali</small>
+            </div>
+
+            <div class="info-box">
+                <span>Puntata</span>
+                <strong id="bet-display">50</strong>
+                <small>crediti virtuali</small>
+            </div>
+        </section>
+
+        <section class="bet-panel">
+            <label for="bet-input">Scegli la puntata</label>
+            <div class="bet-controls">
+                <button id="decrease-bet">−</button>
+                <input type="number" id="bet-input" value="50" min="10" step="10">
+                <button id="increase-bet">+</button>
+            </div>
+        </section>
+
+        <section class="table">
+
+            <div class="dealer-area">
+                <h2>MAZZIERE</h2>
+                <div id="dealer-cards" class="cards"></div>
+                <p id="dealer-score" class="score">Punteggio: 0</p>
+            </div>
+
+            <div class="table-divider">
+                <span>♣</span>
+                <span>BLACKJACK</span>
+                <span>♣</span>
+            </div>
+
+            <div class="player-area">
+                <h2>GIOCATORE</h2>
+                <div id="player-hands" class="player-hands"></div>
+            </div>
+
+            <div id="game-message" class="game-message">
+                Premi NUOVA PARTITA per iniziare
+            </div>
+
+            <div id="insurance-panel" class="insurance-panel hidden">
+                <p>Il mazziere mostra un asso. Vuoi assicurarti?</p>
+                <button id="insurance-yes">SÌ</button>
+                <button id="insurance-no">NO</button>
+            </div>
+
+        </section>
+
+        <section class="action-panel">
+            <button id="hit-button" disabled>CARTA</button>
+            <button id="stand-button" disabled>STAI</button>
+            <button id="double-button" disabled>RADDOPPIA</button>
+            <button id="split-button" disabled>SPLIT</button>
+            <button id="new-game-button">NUOVA PARTITA</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Blackjack con crediti virtuali - Nessuna puntata in denaro reale</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
